@@ -1,0 +1,47 @@
+﻿@* @model IEnumerable<FrontEndCoreV2.Models.PostDTO> *@
+@* @model FrontEndCoreV2.Models.PostDTO *@
+@model IEnumerable<FrontEndCoreV2.Models.postDTO>
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+<div>
+    @* <h2> @Model.Title</h2>
+    <p>
+        @Model.Content
+    </p> *@
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>
+                    <b>User</b>
+                </th>
+                <th>
+                    <b>Post</b>
+                </th>
+                
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.user)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.post_text)
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+</div>

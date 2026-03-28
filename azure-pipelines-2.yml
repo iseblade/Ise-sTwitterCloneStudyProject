@@ -1,0 +1,137 @@
+# Starter pipeline
+# Start with a minimal pipeline that you can customize to build and deploy your code.
+# Add steps that build, run tests, deploy, and more:
+# https://aka.ms/yaml
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  solution: '**/*.sln'
+  dockerfiles: '**/Dockerfile'
+  dockercompose: './docker-compose.yml'
+  buildPlatform: 'Any CPU'
+  buildConfiguration: 'Release'
+  testcsmfilelink: '$(System.DefaultWorkingDirectory)/front-end-template.json'
+  testcsmparametersfilelink: '$(System.DefaultWorkingDirectory)/front-end-parameters.json'
+
+steps:
+- checkout: self
+
+- script: |
+    echo "Listing contents of front-end-template.json"
+    ls front-end-template.json
+  displayName: 'List directory contents'
+
+- task: CopyFiles@2
+  inputs:
+    SourceFolder: 'FrontEndCoreV2/Template'
+    Contents: '**'
+    TargetFolder: '$(build.artifactstagingdirectory)/FrontEndCoreV2'
+
+- task: PublishBuildArtifacts@1
+  inputs:
+    PathtoPublish: '$(Build.ArtifactStagingDirectory)'
+    ArtifactName: 'drop'
+    publishLocation: 'Container'
+
+- task: DownloadBuildArtifacts@0
+  inputs:
+    artifactName: 'drop'
+    downloadPath: '$(Build.ArtifactStagingDirectory)/drop'
+
+- script: |
+    echo "Listing contents of the working directory"
+    ls -R $(Build.ArtifactStagingDirectory)/drop
+  displayName: 'List working directory2'
+
+- script: |
+    echo "Listing contents of the working directory"
+    ls -R $(build.artifactstagingdirectory)
+  displayName: 'List working directory3'
+
+- script: |
+    echo "Listing contents of the working directory"
+    ls -R $(Build.ArtifactStagingDirectory)/drop/drop/FrontEndCoreV2/front-end-template.json
+  displayName: 'List working directory4'
+
+- task: AzureCLI@2
+  inputs:
+    azureSubscription: 'Azure subscription 1(f012f9fe-2e78-4feb-89b1-33e3913a8a78)'
+    scriptType: 'bash'
+    scriptLocation: 'inlineScript'
+    inlineScript: |
+      # Set variables for the template and parameter files
+            TEMPLATE_FILE=front-end-template.json
+            PARAMETER_FILE=front-end-parameters.json
+      
+            # Optional: You can replace these with the actual resource group name and location
+            RESOURCE_GROUP=AdvancedSoftware
+            LOCATION=westeurope
+      
+            # Create the resource group if it doesn't exist
+            az group create --name $RESOURCE_GROUP --location $LOCATION
+      
+            # Deploy the ARM template
+            az deployment group create \
+              --name myDeployment \
+              --resource-group $RESOURCE_GROUP \
+              --template-file $TEMPLATE_FILE \
+              --parameters @$PARAMETER_FILE
+      
+            echo "Deployment completed."
+
+
+
+- task: AzureCLI@2
+  inputs:
+    azureSubscription: 'Azure subscription 1(f012f9fe-2e78-4feb-89b1-33e3913a8a78)'
+    scriptType: 'bash'
+    scriptLocation: 'inlineScript'
+    inlineScript: |
+      # Set variables for the template and parameter files
+            TEMPLATE_FILE=post-template.json
+            PARAMETER_FILE=post-parameters.json
+      
+            # Optional: You can replace these with the actual resource group name and location
+            RESOURCE_GROUP=AdvancedSoftware
+            LOCATION=westeurope
+      
+            # Create the resource group if it doesn't exist
+            az group create --name $RESOURCE_GROUP --location $LOCATION
+      
+            # Deploy the ARM template
+            az deployment group create \
+              --name myDeployment \
+              --resource-group $RESOURCE_GROUP \
+              --template-file $TEMPLATE_FILE \
+              --parameters @$PARAMETER_FILE
+      
+            echo "Deployment completed."
+
+- task: AzureCLI@2
+  inputs:
+    azureSubscription: 'Azure subscription 1(f012f9fe-2e78-4feb-89b1-33e3913a8a78)'
+    scriptType: 'bash'
+    scriptLocation: 'inlineScript'
+    inlineScript: |
+      # Set variables for the template and parameter files
+            TEMPLATE_FILE=post-create-template.json
+            PARAMETER_FILE=post-create-parameters.json
+      
+            # Optional: You can replace these with the actual resource group name and location
+            RESOURCE_GROUP=AdvancedSoftware
+            LOCATION=westeurope
+      
+            # Create the resource group if it doesn't exist
+            az group create --name $RESOURCE_GROUP --location $LOCATION
+      
+            # Deploy the ARM template
+            az deployment group create \
+              --name myDeployment \
+              --resource-group $RESOURCE_GROUP \
+              --template-file $TEMPLATE_FILE \
+              --parameters @$PARAMETER_FILE
+      
+            echo "Deployment completed."
+

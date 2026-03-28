@@ -1,0 +1,45 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "subscriptionId": {
+            "value": "f012f9fe-2e78-4feb-89b1-33e3913a8a78"
+        },
+        "resourceGroupName": {
+            "value": "AdvancedSoftware"
+        },
+        "name": {
+            "value": "ClonePostAccess"
+        },
+        "location": {
+            "value": "West Europe"
+        },
+        "hostingPlanName": {
+            "value": "ASP-AdvancedSoftware-a701"
+        },
+        "serverFarmResourceGroup": {
+            "value": "AdvancedSoftware"
+        },
+        "alwaysOn": {
+            "value": true
+        },
+        "ftpsState": {
+            "value": "FtpsOnly"
+        },
+        "linuxFxVersion": {
+            "value": "DOCKER|twitterclone.azurecr.io/postaccess:latest"
+        },
+        "dockerRegistryUrl": {
+            "value": "https://twitterclone.azurecr.io"
+        },
+        "dockerRegistryUsername": {
+            "value": "TwitterClone"
+        },
+        "dockerRegistryPassword": {
+            "value": "mFhxirmw3dnTXjFjDsm1L+C6iBTobPb+Tbugc40tFI+ACRAYMQwn"
+        },
+        "dockerRegistryStartupCommand": {
+            "value": ""
+        }
+    }
+}

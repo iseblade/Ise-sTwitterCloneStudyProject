@@ -1,0 +1,42 @@
+# Starter pipeline
+# Start with a minimal pipeline that you can customize to build and deploy your code.
+# Add steps that build, run tests, deploy, and more:
+# https://aka.ms/yaml
+
+trigger:
+  branches:
+    include:
+      - main
+
+jobs:
+  - job: Build_Application
+    steps:
+    - task: DotNetCoreCLI@2
+      displayName: Build front end
+      inputs:
+        version: 8.0
+        command: 'build'
+        projects: './FrontEndCoreV2'
+    
+    - task: DotNetCoreCLI@2
+      displayName: Build PostAccess
+      inputs:
+        version: 8.0
+        command: 'build'
+        projects: './PostAccess'
+
+  - job: Build_Docker
+    steps:
+    - task: Docker@2
+      displayName: DockerTime
+      inputs:
+        command: 'buildAndPush'
+        Dockerfile: '**/Dockerfile'
+
+    - task: DockerCompose@0
+      displayName: ComposeSetup
+      inputs:
+        containerregistrytype: 'Azure Container Registry'
+        dockerComposeFile: '**/FrontEndCoreV2/docker-compose.yml'
+        dockerComposeCommand: 'build'
+        action: 'Run a Docker Compose command'

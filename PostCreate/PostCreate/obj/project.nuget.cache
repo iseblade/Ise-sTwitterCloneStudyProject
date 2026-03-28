@@ -1,0 +1,75 @@
+{
+  "version": 2,
+  "dgSpecHash": "Cm+WowgM9BE=",
+  "success": false,
+  "projectFilePath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Npgsql. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "libraryId": "Npgsql",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Playwright. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "libraryId": "Microsoft.Playwright",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.VisualStudio.Azure.Containers.Tools.Targets. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "libraryId": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package RabbitMQ.Client. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "libraryId": "RabbitMQ.Client",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Playwright.NUnit. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "libraryId": "Microsoft.Playwright.NUnit",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Playwright.TestAdapter. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\PostCreate\\PostCreate\\PostCreate.csproj",
+      "libraryId": "Microsoft.Playwright.TestAdapter",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "PostAccess": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

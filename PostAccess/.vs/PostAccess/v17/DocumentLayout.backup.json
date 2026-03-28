@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Progs\\TwitterClone\\PostAccess\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7759F0A-CBA6-4E66-9008-303802005014}|PostAccess\\PostAccess.csproj|d:\\progs\\twitterclone\\postaccess\\postaccess\\postaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B7759F0A-CBA6-4E66-9008-303802005014}|PostAccess\\PostAccess.csproj|solutionrelative:postaccess\\postaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7759F0A-CBA6-4E66-9008-303802005014}|PostAccess\\PostAccess.csproj|d:\\progs\\twitterclone\\postaccess\\postaccess\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7759F0A-CBA6-4E66-9008-303802005014}|PostAccess\\PostAccess.csproj|solutionrelative:postaccess\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7759F0A-CBA6-4E66-9008-303802005014}|PostAccess\\PostAccess.csproj|d:\\progs\\twitterclone\\postaccess\\postaccess\\messagereciver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7759F0A-CBA6-4E66-9008-303802005014}|PostAccess\\PostAccess.csproj|solutionrelative:postaccess\\messagereciver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7759F0A-CBA6-4E66-9008-303802005014}|PostAccess\\PostAccess.csproj|d:\\progs\\twitterclone\\postaccess\\postaccess\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B7759F0A-CBA6-4E66-9008-303802005014}|PostAccess\\PostAccess.csproj|solutionrelative:postaccess\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Progs\\TwitterClone\\PostAccess\\PostAccess\\Dockerfile",
+              "RelativeDocumentMoniker": "PostAccess\\Dockerfile",
+              "ToolTip": "D:\\Progs\\TwitterClone\\PostAccess\\PostAccess\\Dockerfile",
+              "RelativeToolTip": "PostAccess\\Dockerfile",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-05-13T05:13:40.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PostAccess.csproj",
+              "DocumentMoniker": "D:\\Progs\\TwitterClone\\PostAccess\\PostAccess\\PostAccess.csproj",
+              "RelativeDocumentMoniker": "PostAccess\\PostAccess.csproj",
+              "ToolTip": "D:\\Progs\\TwitterClone\\PostAccess\\PostAccess\\PostAccess.csproj",
+              "RelativeToolTip": "PostAccess\\PostAccess.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-05-13T05:07:57.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MessageReciver.cs",
+              "DocumentMoniker": "D:\\Progs\\TwitterClone\\PostAccess\\PostAccess\\MessageReciver.cs",
+              "RelativeDocumentMoniker": "PostAccess\\MessageReciver.cs",
+              "ToolTip": "D:\\Progs\\TwitterClone\\PostAccess\\PostAccess\\MessageReciver.cs",
+              "RelativeToolTip": "PostAccess\\MessageReciver.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-19T13:41:16.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Progs\\TwitterClone\\PostAccess\\PostAccess\\Program.cs",
+              "RelativeDocumentMoniker": "PostAccess\\Program.cs",
+              "ToolTip": "D:\\Progs\\TwitterClone\\PostAccess\\PostAccess\\Program.cs",
+              "RelativeToolTip": "PostAccess\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-19T13:32:25.338Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

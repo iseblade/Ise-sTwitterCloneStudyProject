@@ -1,0 +1,88 @@
+{
+  "version": 2,
+  "dgSpecHash": "rMbu4kwrOxA=",
+  "success": false,
+  "projectFilePath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\atgeo\\.nuget\\packages\\coverlet.collector\\6.0.0\\coverlet.collector.6.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package NUnit.Analyzers. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "libraryId": "NUnit.Analyzers",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Playwright. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "libraryId": "Microsoft.Playwright",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1103",
+      "level": "Error",
+      "message": "Unable to find a stable package Microsoft.NET.Test.Sdk with version (>= 17.8.0)\r\n  - Found 1 version(s) in Microsoft Visual Studio Offline Packages [ Nearest version: 17.10.0-preview-24080-01 ]\r\n  - Found 0 version(s) in C:\\Program Files\\dotnet\\library-packs",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "libraryId": "Microsoft.NET.Test.Sdk",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Playwright.NUnit. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "libraryId": "Microsoft.Playwright.NUnit",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package NUnit. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "libraryId": "NUnit",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Playwright.TestAdapter. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "libraryId": "Microsoft.Playwright.TestAdapter",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package NUnit3TestAdapter. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\TwitterCloneSolution\\EndToEnd\\EndToEnd.csproj",
+      "libraryId": "NUnit3TestAdapter",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

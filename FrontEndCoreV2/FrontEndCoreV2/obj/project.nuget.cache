@@ -1,0 +1,138 @@
+{
+  "version": 2,
+  "dgSpecHash": "8ag4LKmOrJE=",
+  "success": false,
+  "projectFilePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Identity.Web.UI. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "libraryId": "Microsoft.Identity.Web.UI",
+      "targetGraphs": [
+        "net8.0",
+        "net8.0/linux-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Playwright. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "libraryId": "Microsoft.Playwright",
+      "targetGraphs": [
+        "net8.0",
+        "net8.0/linux-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Identity.Web. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "libraryId": "Microsoft.Identity.Web",
+      "targetGraphs": [
+        "net8.0",
+        "net8.0/linux-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.VisualStudio.Azure.Containers.Tools.Targets. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "libraryId": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets",
+      "targetGraphs": [
+        "net8.0",
+        "net8.0/linux-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package RabbitMQ.Client. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "libraryId": "RabbitMQ.Client",
+      "targetGraphs": [
+        "net8.0",
+        "net8.0/linux-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Playwright.NUnit. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "libraryId": "Microsoft.Playwright.NUnit",
+      "targetGraphs": [
+        "net8.0",
+        "net8.0/linux-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.Playwright.TestAdapter. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "libraryId": "Microsoft.Playwright.TestAdapter",
+      "targetGraphs": [
+        "net8.0",
+        "net8.0/linux-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Npgsql. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "libraryId": "Npgsql",
+      "targetGraphs": [
+        "net8.0",
+        "net8.0/linux-x64"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.NETCore.App.Runtime.linux-x64. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "libraryId": "Microsoft.NETCore.App.Runtime.linux-x64",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.NETCore.App.Host.linux-x64. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "libraryId": "Microsoft.NETCore.App.Host.linux-x64",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1101",
+      "level": "Error",
+      "message": "Unable to find package Microsoft.AspNetCore.App.Runtime.linux-x64. No packages exist with this id in source(s): C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages",
+      "projectPath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "filePath": "E:\\Progs\\Ise'sTwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+      "libraryId": "Microsoft.AspNetCore.App.Runtime.linux-x64",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

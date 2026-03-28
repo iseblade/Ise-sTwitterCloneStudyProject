@@ -1,0 +1,100 @@
+# ASP.NET
+# Build and test ASP.NET projects.
+# Add steps that publish symbols, save build artifacts, deploy, and more:
+# https://docs.microsoft.com/azure/devops/pipelines/apps/aspnet/build-aspnet-4
+
+trigger:
+- main
+
+pool:
+  vmImage: 'Ubuntu-latest'
+
+variables:
+  solution: '**/*.sln'
+  dockerfiles: '**/Dockerfile'
+  dockercompose: './docker-compose.yml'
+  buildPlatform: 'Any CPU'
+  buildConfiguration: 'Release'
+  packagelock: '**/package-lock.json'
+
+steps:
+- task: NuGetToolInstaller@1
+
+- task: NuGetCommand@2
+  inputs:
+    restoreSolution: '$(solution)'
+- task: UseDotNet@2
+  displayName: 'Install .Net SDK 8'
+  inputs:
+    packageType: 'sdk'
+    version: '8.x'
+- script: |
+    cd ./TwitterCloneSolution/EndToEnd
+    dotnet tool install --global Microsoft.Playwright.CLI
+  displayName: 'Install Playwright CLI'
+
+- task: AdvancedSecurity-Codeql-Init@1
+  inputs:
+    languages: 'csharp'
+    querysuite: 'security-extended'
+    
+- task: DotNetCoreCLI@2
+  displayName: Build solution
+  inputs:
+    command: build
+    projects: '$(solution)'
+    arguments: '--configuration $(buildConfiguration)'
+
+
+- task: AdvancedSecurity-Dependency-Scanning@1
+    
+- task: AdvancedSecurity-Codeql-Analyze@1
+
+- task: AdvancedSecurity-Publish@1
+
+
+
+- task: DotNetCoreCLI@2
+  inputs:
+    command: 'publish'
+    publishWebProjects: true
+    projects: './FrontEndCoreV2/FrontEndCoreV2/FrontEndCoreV2.csproj'
+    arguments: '--configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)/publish'
+    zipAfterPublish: false
+
+- script: |
+    nohup dotnet $(Build.ArtifactStagingDirectory)/publish/FrontEndCoreV2/FrontEndCoreV2.dll --urls http://localhost:7250 &
+    # Ensure the application has time to start &
+    sleep 10
+  displayName: 'Start ASP.NET Application'
+
+- script: |
+    cd ./TwitterCloneSolution/EndToEnd
+    chmod -R u+x ./bin/Debug/net8.0/.playwright/node/linux-x64
+    playwright install
+  displayName: 'Run Playwright Install'
+- task: DotNetCoreCLI@2
+  displayName: Run tests
+  env:
+    CI: 'true'
+  inputs:
+    command: test
+    arguments: '--configuration $(buildConfiguration)'
+    projects: '$(solution)'
+    publishTestResults: true
+    
+- task: DockerCompose@0
+  displayName: Docker Compose
+  inputs:
+    azureSubscriptionEndpoint: 'Azure subscription 1(f012f9fe-2e78-4feb-89b1-33e3913a8a78)'
+    azureContainerRegistry: '{"loginServer":"twitterclone.azurecr.io", "id" : "/subscriptions/f012f9fe-2e78-4feb-89b1-33e3913a8a78/resourceGroups/AdvancedSoftware/providers/Microsoft.ContainerRegistry/registries/TwitterClone"}'
+    dockerComposeFile: '$(dockercompose)'
+    dockerComposeCommand: up --build --no-start
+
+- task: DockerCompose@0
+  displayName: Push services
+  inputs:
+    azureSubscriptionEndpoint: 'Azure subscription 1(f012f9fe-2e78-4feb-89b1-33e3913a8a78)'
+    azureContainerRegistry: '{"loginServer":"twitterclone.azurecr.io", "id" : "/subscriptions/f012f9fe-2e78-4feb-89b1-33e3913a8a78/resourceGroups/AdvancedSoftware/providers/Microsoft.ContainerRegistry/registries/TwitterClone"}'
+    dockerComposeFile: '$(dockercompose)'
+    action: Push services

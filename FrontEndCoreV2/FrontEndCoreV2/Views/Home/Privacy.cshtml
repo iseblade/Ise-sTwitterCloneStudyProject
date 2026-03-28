@@ -1,0 +1,18 @@
+﻿@model FrontEndCoreV2.Models.NewPost
+
+@{
+    ViewData["Title"] = "Create post";
+}
+<h1>@ViewData["Title"]</h1>
+
+@* <p>Use this page to detail your site's privacy policy.</p> *@
+<div>
+    <form asp-action="Submit" method="post">
+        <div class="form-group">
+            <label asp-for="PostContent" class="control-label"></label>
+            <input asp-for="PostContent" class="form-control" />
+            <span asp-validation-for="PostContent" class="text-danger"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Create post</button>
+    </form>
+</div>

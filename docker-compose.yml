@@ -1,0 +1,20 @@
+version: '3.4'
+
+services:
+  frontendcorev2:
+    image: twitterclone.azurecr.io/frontendcorev2
+    build:
+      context: .
+      dockerfile: ./FrontEndCoreV2/FrontEndCoreV2/Dockerfile
+
+  postaccess:
+    image: twitterclone.azurecr.io/postaccess
+    build:
+      context: .
+      dockerfile: ./PostAccess/PostAccess/Dockerfile
+
+  postcreate:
+    image: twitterclone.azurecr.io/postcreate
+    build:
+      context: .
+      dockerfile: ./PostCreate/PostCreate/Dockerfile

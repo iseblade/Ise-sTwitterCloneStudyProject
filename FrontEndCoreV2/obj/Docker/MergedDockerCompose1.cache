@@ -1,0 +1,43 @@
+name: dockercompose14210703319912547815
+services:
+  PostAccess:
+    build:
+      context: D:\Progs\TwitterClone\FrontEndCoreV2
+      dockerfile: PostAccess/Dockerfile
+    image: PostAccess
+    networks:
+      default: null
+  frontendcorev2:
+    build:
+      context: D:\Progs\TwitterClone\FrontEndCoreV2
+      dockerfile: FrontEndCoreV2/Dockerfile
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: "8080"
+      ASPNETCORE_HTTPS_PORTS: "8081"
+    image: frontendcorev2
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 8080
+        protocol: tcp
+      - mode: ingress
+        target: 8081
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: C:\Users\atgeo\AppData\Roaming/Microsoft/UserSecrets
+        target: /home/app/.microsoft/usersecrets
+        read_only: true
+        bind:
+          create_host_path: true
+      - type: bind
+        source: C:\Users\atgeo\AppData\Roaming/ASP.NET/Https
+        target: /home/app/.aspnet/https
+        read_only: true
+        bind:
+          create_host_path: true
+networks:
+  default:
+    name: dockercompose14210703319912547815_default

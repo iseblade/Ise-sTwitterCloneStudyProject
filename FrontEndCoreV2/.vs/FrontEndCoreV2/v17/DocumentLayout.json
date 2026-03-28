@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Progs\\TwitterClone\\FrontEndCoreV2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35911F85-6EBD-454A-83F3-D0255BD188C4}|docker-compose.dcproj|d:\\progs\\twitterclone\\frontendcorev2\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{35911F85-6EBD-454A-83F3-D0255BD188C4}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E473E7A8-1FC4-4E9E-92A9-7EE3BCB47D2F}|FrontEndCoreV2\\FrontEndCoreV2.csproj|d:\\progs\\twitterclone\\frontendcorev2\\frontendcorev2\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E473E7A8-1FC4-4E9E-92A9-7EE3BCB47D2F}|FrontEndCoreV2\\FrontEndCoreV2.csproj|solutionrelative:frontendcorev2\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35911F85-6EBD-454A-83F3-D0255BD188C4}|docker-compose.dcproj|d:\\progs\\twitterclone\\frontendcorev2\\docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{35911F85-6EBD-454A-83F3-D0255BD188C4}|docker-compose.dcproj|solutionrelative:docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E473E7A8-1FC4-4E9E-92A9-7EE3BCB47D2F}|FrontEndCoreV2\\FrontEndCoreV2.csproj|d:\\progs\\twitterclone\\frontendcorev2\\frontendcorev2\\frontendcorev2.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{E473E7A8-1FC4-4E9E-92A9-7EE3BCB47D2F}|FrontEndCoreV2\\FrontEndCoreV2.csproj|solutionrelative:frontendcorev2\\frontendcorev2.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\atgeo\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.19.6\\build\\Container.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E473E7A8-1FC4-4E9E-92A9-7EE3BCB47D2F}|FrontEndCoreV2\\FrontEndCoreV2.csproj|d:\\progs\\twitterclone\\frontendcorev2\\frontendcorev2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E473E7A8-1FC4-4E9E-92A9-7EE3BCB47D2F}|FrontEndCoreV2\\FrontEndCoreV2.csproj|solutionrelative:frontendcorev2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrontEndCoreV2",
+              "DocumentMoniker": "D:\\Progs\\TwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+              "RelativeDocumentMoniker": "FrontEndCoreV2\\FrontEndCoreV2.csproj",
+              "ToolTip": "D:\\Progs\\TwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\FrontEndCoreV2.csproj",
+              "RelativeToolTip": "FrontEndCoreV2\\FrontEndCoreV2.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-06-03T00:57:59.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "D:\\Progs\\TwitterClone\\FrontEndCoreV2\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "D:\\Progs\\TwitterClone\\FrontEndCoreV2\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2024-05-26T19:22:22.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Container.targets",
+              "DocumentMoniker": "C:\\Users\\atgeo\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.19.6\\build\\Container.targets",
+              "ToolTip": "C:\\Users\\atgeo\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.19.6\\build\\Container.targets",
+              "ViewState": "AQIAAMcAAAAAAAAAAAAawNYAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2024-05-26T17:34:46.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\Progs\\TwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\Dockerfile",
+              "RelativeDocumentMoniker": "FrontEndCoreV2\\Dockerfile",
+              "ToolTip": "D:\\Progs\\TwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\Dockerfile",
+              "RelativeToolTip": "FrontEndCoreV2\\Dockerfile",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-05-26T17:31:12.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "docker-compose.dcproj",
+              "DocumentMoniker": "D:\\Progs\\TwitterClone\\FrontEndCoreV2\\docker-compose.dcproj",
+              "RelativeDocumentMoniker": "docker-compose.dcproj",
+              "ToolTip": "D:\\Progs\\TwitterClone\\FrontEndCoreV2\\docker-compose.dcproj",
+              "RelativeToolTip": "docker-compose.dcproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-05-22T08:09:48.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Progs\\TwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\Program.cs",
+              "RelativeDocumentMoniker": "FrontEndCoreV2\\Program.cs",
+              "ToolTip": "D:\\Progs\\TwitterClone\\FrontEndCoreV2\\FrontEndCoreV2\\Program.cs",
+              "RelativeToolTip": "FrontEndCoreV2\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-19T13:35:16.543Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

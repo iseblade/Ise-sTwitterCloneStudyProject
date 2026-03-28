@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: twitterclonedeployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: twitterclone
+  template:
+    metadata:
+      labels:
+        app: twitterclone
+    spec:
+      containers:
+        - name: frontendcorev2
+          image: twitterclone.azurecr.io/frontendcorev2:$(Build.BuildId)
+          ports:
+            - containerPort: 80
